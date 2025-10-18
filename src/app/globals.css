@@ -3,13 +3,18 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --dark-background-primary: #0d0d0d;
+  --dark-background-secondary: #1a1a1a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-dark-background-primary: var(--dark-background-primary);
+  --color-dark-background-secondary: var(--dark-background-secondary);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --radius-default: 10px;
 }
 
 @media (prefers-color-scheme: dark) {
